@@ -1,0 +1,19 @@
+api: 4
+id: sakura.voice.ptt
+name: 语音按键
+author: RicarduMWu
+description: 像 Coopanion 一样按住说话键对 Sakura 说话：松开发送，Sakura 用她自己的声音回答。
+version: 0.1.2
+entry: plugin:VoicePttPlugin
+enabled: false
+priority: 80
+provides: []
+requires:
+  - sakura.host.settings
+  - sakura.host.logging
+  - sakura.host.conversation
+  - sakura.host.character
+presentation:
+  kind: extension
+  category: voice
+  icon: mic

@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "mode": "hold",
+  "hotkey": "F9",
+  "language": "auto",
+  "beeps": true,
+  "device": "",
+  "maxSeconds": 60,
+  "vadThreshold": 0.5,
+  "modelDir": ""
+}
